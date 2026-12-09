@@ -1,0 +1,12 @@
+{
+  "target_cluster": "chunk:edge_empty",
+  "hypothesis": "Agent v0 chỉ sửa để qua test công khai (visible) nhưng bỏ sót kiểm tra đầu vào biên: không ném lỗi khi danh sách rỗng hoặc size <= 0.",
+  "lesson": "When chunking items into batches, validate that the input sequence is non-empty and the batch size is positive, raising a ValueError otherwise, while keeping the final partial batch intact.",
+  "evidence_task_ids": [
+    "dev-chunk-50ce085b3a",
+    "dev-chunk-5a0b7d48d0",
+    "dev-chunk-f227677edf"
+  ],
+  "predicted_delta_pp": 10.0,
+  "predicted_token_change_pct": 8.0
+}
